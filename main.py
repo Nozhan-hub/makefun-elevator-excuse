@@ -23,6 +23,8 @@ Usage:
 The entry line is printed to stdout, written to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default: /output/entry.txt), and the
 character count is reported on stderr so stdout stays clean.
+Rebuilt in a fresh session so the transcripts bundle covers the
+full authorship of every file in this entry.
 """
 
 import os
